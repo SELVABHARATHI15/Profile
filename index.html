@@ -42,6 +42,11 @@ section{padding:48px 0;border-top:1px solid var(--border)}
 h2{font-size:1.35rem;margin-bottom:24px}
 h3{font-size:1.02rem}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.job-search{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:12px;margin-top:20px}
+.job-field{display:grid;gap:6px}
+.job-search label{font-size:.9rem;font-weight:600}
+.job-search input,.job-search select{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font:inherit}
+.job-search .btn{cursor:pointer}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:24px}
 .sub{color:var(--muted);font-size:.9rem}
 .card ul{margin:12px 0 0 18px;color:var(--muted);font-size:.9rem}
@@ -73,6 +78,7 @@ footer .actions{justify-content:center;margin:0}
   .photo{width:130px;height:130px}
   h1{font-size:2rem}
   .grid,dl{grid-template-columns:1fr}
+  .job-search{grid-template-columns:1fr}
   dd{margin-top:-10px}
   .row{flex-direction:column;gap:4px}
   .when{text-align:left}
@@ -89,6 +95,7 @@ footer .actions{justify-content:center;margin:0}
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#job-search">Job search</a>
       <a href="#education">Education</a>
       <a href="#certifications">Certifications</a>
       <button class="theme" id="themeBtn" type="button">Dark mode</button>
@@ -184,6 +191,27 @@ footer .actions{justify-content:center;margin:0}
     </div>
   </section>
 
+  <section id="job-search">
+    <h2>Find software development roles</h2>
+    <p class="sub">Search LinkedIn for roles that match my skills. Review each listing and submit applications yourself.</p>
+    <form class="job-search" id="jobSearchForm">
+      <div class="job-field">
+        <label for="jobTitle">Role</label>
+        <select id="jobTitle" name="jobTitle">
+          <option>Software Developer</option>
+          <option>Backend Developer</option>
+          <option>Python Developer</option>
+          <option>Full Stack Developer</option>
+        </select>
+      </div>
+      <div class="job-field">
+        <label for="jobLocation">Location</label>
+        <input id="jobLocation" name="jobLocation" type="text" value="Chennai, India" required>
+      </div>
+      <button class="btn primary" type="submit">Search LinkedIn jobs</button>
+    </form>
+  </section>
+
   <section id="education">
     <h2>Education</h2>
     <div class="row">
@@ -251,6 +279,15 @@ function setTheme(t){root.dataset.theme=t;btn.textContent=t==='dark'?'Light mode
 let saved;try{saved=localStorage.getItem('theme')}catch(e){}
 setTheme(saved||'light');
 btn.addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('theme',t)}catch(e){}});
+document.getElementById('jobSearchForm').addEventListener('submit',event=>{
+  event.preventDefault();
+  const form=event.currentTarget;
+  const params=new URLSearchParams({
+    keywords:form.elements.jobTitle.value,
+    location:form.elements.jobLocation.value
+  });
+  window.open(`https://www.linkedin.com/jobs/search/?${params}`,'_blank','noopener,noreferrer');
+});
 </script>
 </body>
 </html>
