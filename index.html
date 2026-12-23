@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Selvabharathi S | IT Graduate Portfolio</title>
-<meta name="description" content="Selvabharathi S, B.Tech Information Technology graduate (2026). Software development and computer networking.">
+<meta name="description" content="Selvabharathi S, Information Technology graduate (2026). Software development with Python, Java, Node.js and Oracle APEX.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f8fa;--surface:#fff;--text:#17202e;--muted:#566174;--border:#e3e7ee;--accent:#1f4e9c;--on-accent:#fff}
@@ -32,6 +32,7 @@ h1{font-size:2.6rem;line-height:1.15;letter-spacing:-.02em;margin-bottom:16px}
 .btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;font-size:.9rem;text-decoration:none;border:1px solid var(--accent)}
 .btn.primary{background:var(--accent);color:var(--on-accent)}
 .contacts{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;font-size:.88rem}
+.contacts li{color:var(--muted)}
 .contacts a{color:var(--muted);text-decoration:none;overflow-wrap:anywhere}
 .contacts a:hover{color:var(--accent);text-decoration:underline}
 .photo{width:180px;height:180px;flex-shrink:0;border-radius:50%;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;overflow:hidden;font-size:2.4rem;font-weight:600;color:var(--accent)}
@@ -86,6 +87,7 @@ footer .actions{justify-content:center;margin:0}
     <a class="name" href="#top">Selvabharathi S</a>
     <div class="links">
       <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
       <a href="#certifications">Certifications</a>
@@ -98,14 +100,15 @@ footer .actions{justify-content:center;margin:0}
 
   <div class="hero">
     <div>
-      <p class="eyebrow">B.Tech Information Technology · Class of 2026</p>
+      <p class="eyebrow">Information Technology · Class of 2026</p>
       <h1>Selvabharathi S</h1>
-      <p class="bio">IT graduate with skills in software development and computer networking. I am looking for a role where I can contribute to application development and network infrastructure management while continuing to build my technical expertise.</p>
+      <p class="bio">Information Technology graduate with hands-on experience building secure, database-driven applications in Python, Java, Node.js and Oracle APEX. I have completed two software developer internships and focus on writing clean, secure and well-tested code.</p>
       <div class="actions">
         <a class="btn primary" href="Selvabharathi_S_Resume.pdf" download>Download résumé</a>
         <a class="btn" href="mailto:sselvabharathi1512@gmail.com">Contact me</a>
       </div>
       <ul class="contacts">
+        <li>Chennai, India</li>
         <li><a href="tel:+917603861914">+91 76038 61914</a></li>
         <li><a href="mailto:sselvabharathi1512@gmail.com">sselvabharathi1512@gmail.com</a></li>
         <li><a href="https://linkedin.com/in/selvabharathi15" target="_blank" rel="noopener">LinkedIn</a></li>
@@ -118,32 +121,64 @@ footer .actions{justify-content:center;margin:0}
   <section id="skills">
     <h2>Technical Skills</h2>
     <dl>
-      <dt>Programming languages</dt><dd>C, Python, Java</dd>
-      <dt>Web technologies</dt><dd>HTML, CSS, JavaScript, Node.js</dd>
-      <dt>Databases and networking</dt><dd>SQL, MongoDB, Cisco Packet Tracer</dd>
-      <dt>Development and AI tools</dt><dd>Git, GitHub, VS Code, Cursor, Windsurf</dd>
+      <dt>Languages</dt><dd>Python, Java, SQL, JavaScript, C</dd>
+      <dt>Backend and APIs</dt><dd>Node.js, Express, RESTful APIs, JWT, OAuth (client credentials)</dd>
+      <dt>Frontend</dt><dd>React, HTML, CSS</dd>
+      <dt>Databases</dt><dd>Oracle APEX / ORDS, SQL, MongoDB</dd>
+      <dt>Security</dt><dd>Argon2id password hashing, role-based access control</dd>
+      <dt>Networking</dt><dd>Cisco Packet Tracer</dd>
+      <dt>Tools</dt><dd>Git, GitHub, Postman, Microsoft Excel, VS Code, Cursor, Windsurf</dd>
     </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Internships</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Software Developer Intern</h3>
+        <p class="sub">Career Solution</p>
+        <ul>
+          <li>Designed data models and database-backed REST APIs for an e-commerce app and an online learning app</li>
+          <li>Tested and documented APIs in Postman to verify behaviour and catch defects early</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Software Developer Intern</h3>
+        <p class="sub">CodSoft · Oct – Nov 2025</p>
+        <ul>
+          <li>Developed an e-commerce platform with backend service logic and persistent data storage</li>
+          <li>Used Git and GitHub for version control</li>
+        </ul>
+      </article>
+    </div>
   </section>
 
   <section id="projects">
     <h2>Projects</h2>
     <div class="grid">
       <article class="card">
-        <h3>PII Detection App</h3>
-        <p class="sub">Java, XML, Android Studio</p>
+        <h3>Student ERP</h3>
+        <p class="sub">React, Express, Oracle APEX / ORDS</p>
         <ul>
-          <li>Built an Android app that detects and blurs personally identifiable information in images</li>
-          <li>Used image processing to identify faces, ID documents and text</li>
-          <li>Implemented real-time blurring with a privacy-first design</li>
+          <li>Built a role-based student management system with admin, staff and student roles, each seeing its own pages</li>
+          <li>Secured access with Argon2id password hashing and OAuth client-credentials authentication to the ORDS database APIs</li>
+          <li>Developed attendance, marks, timetable, announcement and online test modules, with admin-managed accounts</li>
         </ul>
       </article>
       <article class="card">
-        <h3>E-Commerce Backend</h3>
-        <p class="sub">Node.js, Express.js, MongoDB</p>
+        <h3>PII Detection and Blurring System</h3>
+        <p class="sub">Python, OpenCV, Tesseract OCR</p>
         <ul>
-          <li>Built a backend that manages products, users, orders and transactions</li>
-          <li>Designed RESTful APIs and core data schemas</li>
-          <li>Added JWT-based authentication and authorization, with a focus on security and scalability</li>
+          <li>Built a tool that reads text from images and detects PII such as email, phone, Aadhaar, PAN and card numbers</li>
+          <li>Blurred the detected regions with OpenCV to protect sensitive data</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>E-Commerce Application</h3>
+        <p class="sub">Node.js, Express, JWT</p>
+        <ul>
+          <li>Developed RESTful APIs with JWT authentication for product listings, cart and order handling</li>
+          <li>Tested and documented the APIs in Postman</li>
         </ul>
       </article>
     </div>
@@ -152,17 +187,26 @@ footer .actions{justify-content:center;margin:0}
   <section id="education">
     <h2>Education</h2>
     <div class="row">
-      <div><h3>B.Tech, Information Technology</h3><p class="sub">E.G.S. Pillay Engineering College, Nagapattinam</p></div>
-      <p class="when">2022 – 2026<br>CGPA 7.3</p>
+      <div><h3>B.E. / B.Tech, Information Technology</h3><p class="sub">Edayathangudy G.S. Pillay Engineering College, Nagapattinam</p></div>
+      <p class="when">2022 – 2026<br>73%</p>
     </div>
     <div class="row">
-      <div><h3>Higher Secondary Certificate (Class 12)</h3><p class="sub">Manba Ul Ula Hr. Sec. School, Koothanallur</p></div>
-      <p class="when">2022<br>79%</p>
+      <div><h3>Class XII, Computer Science</h3><p class="sub">Manba Ul Ula Hr. Sec. School, Koothanallur</p></div>
+      <p class="when">2021 – 2022<br>78%</p>
     </div>
     <div class="row">
-      <div><h3>SSLC (Class 10)</h3><p class="sub">Govt. Hr. Sec. School, Vadapathimangalam</p></div>
-      <p class="when">2020<br>65%</p>
+      <div><h3>Class X</h3><p class="sub">Govt. Hr. Sec. School, Vadapathimangalam</p></div>
+      <p class="when">2019 – 2020<br>64%</p>
     </div>
+  </section>
+
+  <section id="leadership">
+    <h2>Leadership and Activities</h2>
+    <ul class="list">
+      <li>Secretary, Cool Coder technical club <span>EGS Pillay Engineering College</span></li>
+      <li>Leadership Award 2024 <span>EGS Pillay Engineering College</span></li>
+      <li>Volunteer, ISRO expo <span>EGS Pillay Engineering College</span></li>
+    </ul>
   </section>
 
   <section id="certifications">
@@ -193,7 +237,7 @@ footer .actions{justify-content:center;margin:0}
 <footer>
   <div class="wrap">
     <h2>Get in touch</h2>
-    <p>I am open to opportunities in software development and networking.</p>
+    <p>I am open to opportunities in software development.</p>
     <div class="actions">
       <a class="btn primary" href="mailto:sselvabharathi1512@gmail.com">Email me</a>
       <a class="btn" href="Selvabharathi_S_Resume.pdf" download>Download résumé</a>
