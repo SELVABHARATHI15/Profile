@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificates | Selvabharathi S</title>
+<meta name="description" content="Course completion certificates of Selvabharathi S.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fa;--surface:#fff;--text:#17202e;--muted:#566174;--border:#e3e7ee;--accent:#1f4e9c;--on-accent:#fff}
+[data-theme="dark"]{--bg:#0f131a;--surface:#171d27;--text:#e8ecf3;--muted:#a3adbf;--border:#283041;--accent:#7fabf0;--on-accent:#0f131a}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;background:var(--surface);border-bottom:1px solid var(--border);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+.name{font-weight:700;color:var(--text);text-decoration:none}
+.links{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500}
+.links a:hover{color:var(--accent)}
+.theme{background:none;border:1px solid var(--border);color:var(--muted);border-radius:6px;padding:5px 12px;font:inherit;font-size:.82rem;cursor:pointer}
+
+.hero{display:flex;justify-content:space-between;align-items:center;gap:48px;padding:72px 0 56px}
+.eyebrow{color:var(--accent);font-weight:600;font-size:.9rem;margin-bottom:8px}
+h1{font-size:2.6rem;line-height:1.15;letter-spacing:-.02em;margin-bottom:16px}
+.bio{color:var(--muted);max-width:540px;margin-bottom:28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;font-size:.9rem;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.contacts{display:flex;flex-wrap:wrap;gap:6px 20px;list-style:none;font-size:.88rem}
+.contacts li{color:var(--muted)}
+.contacts a{color:var(--muted);text-decoration:none;overflow-wrap:anywhere}
+.contacts a:hover{color:var(--accent);text-decoration:underline}
+.photo{width:180px;height:180px;flex-shrink:0;border-radius:50%;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;overflow:hidden;font-size:2.4rem;font-weight:600;color:var(--accent)}
+.photo img{width:100%;height:100%;object-fit:cover}
+
+section{padding:48px 0;border-top:1px solid var(--border)}
+h2{font-size:1.35rem;margin-bottom:24px}
+h3{font-size:1.02rem}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:24px}
+.sub{color:var(--muted);font-size:.9rem}
+.card ul{margin:12px 0 0 18px;color:var(--muted);font-size:.9rem}
+
+dl{display:grid;grid-template-columns:200px 1fr;gap:14px 24px}
+dt{font-weight:600;font-size:.92rem}
+dd{color:var(--muted);font-size:.92rem}
+
+.row{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-bottom:1px solid var(--border)}
+.row:first-of-type{padding-top:0}
+.row:last-child{border-bottom:0;padding-bottom:0}
+.when{text-align:right;white-space:nowrap;color:var(--muted);font-size:.88rem}
+
+.list{list-style:none}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--border);font-size:.92rem}
+.list li:last-child{border-bottom:0}
+.list span{color:var(--muted);text-align:right}
+
+footer{border-top:1px solid var(--border);padding:48px 0 56px;text-align:center}
+footer h2{margin-bottom:8px}
+footer p{color:var(--muted);margin-bottom:20px}
+footer .actions{justify-content:center;margin:0}
+
+@media(max-width:700px){
+  header{position:static}
+  nav{padding:12px 0}
+  .links{gap:14px}
+  .hero{flex-direction:column-reverse;align-items:flex-start;gap:28px;padding:40px 0}
+  .photo{width:130px;height:130px}
+  h1{font-size:2rem}
+  .grid,dl{grid-template-columns:1fr}
+  dd{margin-top:-10px}
+  .row{flex-direction:column;gap:4px}
+  .when{text-align:left}
+}
+@media print{header,.actions,footer{display:none}body{background:#fff}section{break-inside:avoid;padding:20px 0}}
+.page{padding:48px 0}
+.page h1{margin-bottom:8px}
+.page>.sub{margin-bottom:32px}
+.cert{display:flex;flex-direction:column;gap:8px}
+.preview{display:grid;place-items:center;aspect-ratio:4/3;background:#fff;border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:8px}
+.preview img{width:100%;height:100%;object-fit:contain}
+.certlinks{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;font-size:.9rem;font-weight:500}
+@media print{.certlinks{display:none}.cert{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="name" href="index.html">Selvabharathi S</a>
+    <div class="links">
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#education">Education</a>
+      <a href="certificates.html" aria-current="page">Certificates</a>
+      <button class="theme" id="themeBtn" type="button">Dark mode</button>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap page" id="top">
+    <h1>Certificates</h1>
+    <p class="sub">Course completion certificates, newest first. Select a preview to open the full file.</p>
+    <div class="grid">
+      <article class="card cert">
+        <a class="preview" href="certificates/Generative%20AI%20Foundations%20IT%20Integration%20with%20Generative%20AI.pdf" target="_blank" rel="noopener"><img src="certificates/previews/genai-foundations.jpg" alt="Preview of the Generative AI Foundations: IT Integration with Generative AI certificate" width="800" height="565" loading="lazy"></a>
+        <h3>Generative AI Foundations: IT Integration with Generative AI</h3>
+        <p class="sub">Infosys Springboard · 17 June 2026</p>
+        <p class="certlinks"><a href="certificates/Generative%20AI%20Foundations%20IT%20Integration%20with%20Generative%20AI.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/data%20analytics%20selvabharathi.pdf" target="_blank" rel="noopener"><img src="certificates/previews/data-analytics.jpg" alt="Preview of the Fundamentals of Data Analytics certificate" width="800" height="565" loading="lazy"></a>
+        <h3>Fundamentals of Data Analytics</h3>
+        <p class="sub">Infosys Springboard · 4 February 2026</p>
+        <p class="certlinks"><a href="certificates/data%20analytics%20selvabharathi.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/Introduction_to_Python_OpenCV.pdf" target="_blank" rel="noopener"><img src="certificates/previews/python-opencv.jpg" alt="Preview of the Introduction to Python OpenCV certificate" width="800" height="566" loading="lazy"></a>
+        <h3>Introduction to Python OpenCV</h3>
+        <p class="sub">Simplilearn SkillUp · 19 November 2025</p>
+        <p class="certlinks"><a href="certificates/Introduction_to_Python_OpenCV.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/aws%20selva.pdf" target="_blank" rel="noopener"><img src="certificates/previews/aws-cloud-practitioner.jpg" alt="Preview of the AWS Cloud Practitioner Essentials certificate" width="800" height="618" loading="lazy"></a>
+        <h3>AWS Cloud Practitioner Essentials</h3>
+        <p class="sub">AWS Training &amp; Certification · 20 October 2025</p>
+        <p class="certlinks"><a href="certificates/aws%20selva.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/block%20chain.pdf" target="_blank" rel="noopener"><img src="certificates/previews/blockchain.jpg" alt="Preview of the What is blockchain? (Mobile Version) certificate" width="800" height="618" loading="lazy"></a>
+        <h3>What is blockchain? (Mobile Version)</h3>
+        <p class="sub">IBM SkillsBuild · 19 May 2025</p>
+        <p class="certlinks"><a href="certificates/block%20chain.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/8617455_Introduction_to_Generative_AI_Studio_8263203.pdf" target="_blank" rel="noopener"><img src="certificates/previews/generative-ai-studio.jpg" alt="Preview of the Introduction to Generative AI Studio certificate" width="800" height="566" loading="lazy"></a>
+        <h3>Introduction to Generative AI Studio</h3>
+        <p class="sub">Simplilearn SkillUp (powered by Google Cloud) · 27 April 2025</p>
+        <p class="certlinks"><a href="certificates/8617455_Introduction_to_Generative_AI_Studio_8263203.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/8617455_Introduction_to_Prompt_Engineering_8261135.pdf" target="_blank" rel="noopener"><img src="certificates/previews/prompt-engineering.jpg" alt="Preview of the Introduction to Prompt Engineering certificate" width="800" height="566" loading="lazy"></a>
+        <h3>Introduction to Prompt Engineering</h3>
+        <p class="sub">Simplilearn SkillUp · 27 April 2025</p>
+        <p class="certlinks"><a href="certificates/8617455_Introduction_to_Prompt_Engineering_8261135.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/HTML5%20CERTIFICATE%20-%20SELVABHARATHI%20S.pdf" target="_blank" rel="noopener"><img src="certificates/previews/html5.jpg" alt="Preview of the HTML5 - The Language certificate" width="800" height="565" loading="lazy"></a>
+        <h3>HTML5 - The Language</h3>
+        <p class="sub">Infosys Springboard · 19 March 2025</p>
+        <p class="certlinks"><a href="certificates/HTML5%20CERTIFICATE%20-%20SELVABHARATHI%20S.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/web%20and%20network%20technology%20-selvabharathi.pdf" target="_blank" rel="noopener"><img src="certificates/previews/networking-web.jpg" alt="Preview of the Networking and Web Technology certificate" width="800" height="565" loading="lazy"></a>
+        <h3>Networking and Web Technology</h3>
+        <p class="sub">Infosys Springboard · 7 March 2025</p>
+        <p class="certlinks"><a href="certificates/web%20and%20network%20technology%20-selvabharathi.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/IBMDesign20250203-25-22qf8k.pdf" target="_blank" rel="noopener"><img src="certificates/previews/ai-getting-started.jpg" alt="Preview of the Getting Started with Artificial Intelligence certificate" width="800" height="618" loading="lazy"></a>
+        <h3>Getting Started with Artificial Intelligence</h3>
+        <p class="sub">IBM SkillsBuild · 3 February 2025</p>
+        <p class="certlinks"><a href="certificates/IBMDesign20250203-25-22qf8k.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a>
+          <a href="https://www.credly.com/badges/c214afb8-d28d-4ea9-8d63-0fccdce259de" target="_blank" rel="noopener">Verify</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/python%20basic.pdf" target="_blank" rel="noopener"><img src="certificates/previews/python-basics.jpg" alt="Preview of the Basics of Python certificate" width="800" height="565" loading="lazy"></a>
+        <h3>Basics of Python</h3>
+        <p class="sub">Infosys Springboard · 16 May 2024</p>
+        <p class="certlinks"><a href="certificates/python%20basic.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/DBMS%20PART%201.pdf" target="_blank" rel="noopener"><img src="certificates/previews/dbms-part-1.jpg" alt="Preview of the Database Management System Part - 1 certificate" width="800" height="565" loading="lazy"></a>
+        <h3>Database Management System Part - 1</h3>
+        <p class="sub">Infosys Springboard · 15 May 2024</p>
+        <p class="certlinks"><a href="certificates/DBMS%20PART%201.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+      <article class="card cert">
+        <a class="preview" href="certificates/IT-Selvabharathi%20S.pdf" target="_blank" rel="noopener"><img src="certificates/previews/pystorm.jpg" alt="Preview of the Pystorm: Full Stack Development with Python certificate" width="800" height="618" loading="lazy"></a>
+        <h3>Pystorm: Full Stack Development with Python</h3>
+        <p class="sub">DATANERDZ.AI, in association with EGS Pillay Engineering College · 8 – 14 May 2024</p>
+        <p class="certlinks"><a href="certificates/IT-Selvabharathi%20S.pdf" target="_blank" rel="noopener">View full certificate (PDF)</a></p>
+      </article>
+    </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I am open to opportunities in software development.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:sselvabharathi1512@gmail.com">Email me</a>
+      <a class="btn" href="Selvabharathi_S_Resume.pdf" download>Download résumé</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const root=document.documentElement,btn=document.getElementById('themeBtn');
+function setTheme(t){root.dataset.theme=t;btn.textContent=t==='dark'?'Light mode':'Dark mode'}
+let saved;try{saved=localStorage.getItem('theme')}catch(e){}
+setTheme(saved||'light');
+btn.addEventListener('click',()=>{const t=root.dataset.theme==='dark'?'light':'dark';setTheme(t);try{localStorage.setItem('theme',t)}catch(e){}});
+</script>
+</body>
+</html>
